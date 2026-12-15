@@ -29,7 +29,7 @@ export default function AboutPage() {
     <ul>
       <li><strong>Backend:</strong> Node.js, NestJS, Express.js, TypeScript, REST APIs</li>
       <li><strong>Databases:</strong> PostgreSQL, MySQL, Supabase, Sequelize, TypeORM, SQL, database design</li>
-      <li><strong>API:</strong> JWT authentication, role-based access control, file uploads, pagination, migrations, Swagger/OpenAPI</li>
+      <li><strong>API capabilities:</strong> JWT authentication, role-based access control (RBAC), file uploads, pagination, database migrations, Swagger/OpenAPI documentation, rate limiting, health checks, and structured logging</li>
       <li><strong>Frontend:</strong> React, JavaScript, HTML, CSS</li>
       <li><strong>Languages:</strong> Java, PHP, C, Python</li>
       <li><strong>Tools:</strong> Git, GitHub, Docker, Postman</li>
