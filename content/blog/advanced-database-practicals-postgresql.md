@@ -1,6 +1,6 @@
 ---
 title: 'What I Practiced in Advanced Database: PostgreSQL'
-slug: ''
+slug: advance-database-dsc-482
 date: 2026-12-20
 description: Notes from my Advanced Database practicals, covering SQL queries, PostgreSQL features, and PL/pgSQL routines.
 seoTitle: Advanced Database Practicals with PostgreSQL | Saaiil Basnet
