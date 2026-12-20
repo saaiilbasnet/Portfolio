@@ -1,0 +1,31 @@
+{
+  "title": "Saaiil Basnet",
+  "seoTitle": "Saaiil Basnet | Backend Engineer",
+  "seoDescription": "Backend engineer in Nepal building Node.js, NestJS, and PostgreSQL applications, APIs, and exploring AI/ML.",
+  "role": "Backend Developer | Node.js · NestJS · PostgreSQL",
+  "tagline": "I build backend systems, REST APIs, and database-driven applications. Currently investing time in AI/ML.",
+  "location": "Jhapa, Nepal · Junior Backend Developer at Online Notes Nepal",
+  "about_link_label": "About me",
+  "contact_link_label": "Contact me",
+  "projects_heading": "Selected Projects",
+  "projects": [
+    {
+      "name": "NestJS Enterprise Starter",
+      "description": "A reusable API foundation with JWT authentication, role-based access, PostgreSQL, file uploads, pagination, migrations, and Swagger documentation.",
+      "stack": "NestJS · TypeScript · PostgreSQL · TypeORM",
+      "url": "https://github.com/saaiilbasnet/nestjs-enterprise-starter"
+    },
+    {
+      "name": "Personal Finance Tracker",
+      "description": "A BCSIT Project I application for tracking income, expenses, budgets, and financial summaries.",
+      "stack": "React · Node.js · Supabase · Chart.js",
+      "url": "https://github.com/saaiilbasnet/FinanceTracker"
+    },
+    {
+      "name": "Linux Keyboard Fix",
+      "description": "A Python evdev workaround for a keyboard hardware fault, with a systemd service that recovers after reconnects.",
+      "stack": "Python · evdev · systemd",
+      "url": "https://github.com/saaiilbasnet/zifriend-t62-ghostkey-fix"
+    }
+  ]
+}

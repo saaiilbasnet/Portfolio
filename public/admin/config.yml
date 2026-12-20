@@ -9,6 +9,96 @@ publish_mode: editorial_workflow
 show_preview_links: false
 
 collections:
+  - name: pages
+    label: Pages and site settings
+    files:
+      - name: site
+        label: Site settings
+        file: content/site.json
+        fields:
+          - { label: Site name, name: name, widget: string }
+          - { label: Site title, name: title, widget: string }
+          - { label: Description, name: description, widget: text }
+          - { label: SEO title, name: seoTitle, widget: string }
+          - { label: SEO description, name: seoDescription, widget: text }
+          - label: Navigation
+            name: navigation
+            widget: list
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: URL, name: url, widget: string }
+          - { label: GitHub URL, name: github, widget: string }
+          - { label: LinkedIn URL, name: linkedin, widget: string }
+          - { label: Email, name: email, widget: string }
+
+      - name: home
+        label: Homepage
+        file: content/home.json
+        fields:
+          - { label: Heading, name: title, widget: string }
+          - { label: SEO title, name: seoTitle, widget: string }
+          - { label: SEO description, name: seoDescription, widget: text }
+          - { label: Role line, name: role, widget: string }
+          - { label: Introduction, name: tagline, widget: text }
+          - { label: Location and current role, name: location, widget: string }
+          - { label: About link label, name: about_link_label, widget: string }
+          - { label: Contact link label, name: contact_link_label, widget: string }
+          - { label: Projects heading, name: projects_heading, widget: string }
+          - label: Projects
+            name: projects
+            widget: list
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Technology stack, name: stack, widget: string }
+              - { label: Project URL, name: url, widget: string }
+
+      - name: about
+        label: About page
+        file: content/about.json
+        fields:
+          - { label: Heading, name: title, widget: string }
+          - { label: Search description, name: description, widget: text }
+          - { label: SEO title, name: seoTitle, widget: string }
+          - { label: SEO description, name: seoDescription, widget: text }
+          - { label: Introduction, name: intro, widget: markdown }
+          - { label: Experience heading, name: experience_heading, widget: string }
+          - label: Experience
+            name: experience
+            widget: list
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Organization, name: organization, widget: string }
+              - { label: Dates and location, name: dates, widget: string }
+              - { label: Description, name: description, widget: text, required: false }
+          - { label: Education heading, name: education_heading, widget: string }
+          - label: Education
+            name: education
+            widget: list
+            fields:
+              - { label: Qualification, name: qualification, widget: string }
+              - { label: Institution and dates, name: institution, widget: string }
+              - { label: Details, name: details, widget: text, required: false }
+          - { label: Skills heading, name: skills_heading, widget: string }
+          - label: Skills
+            name: skills
+            widget: list
+            fields:
+              - { label: Category, name: category, widget: string }
+              - { label: Skills, name: items, widget: string }
+          - { label: Coursework heading, name: coursework_heading, widget: string }
+          - { label: Coursework, name: coursework, widget: markdown }
+
+      - name: blog_page
+        label: Blog page
+        file: content/blog-page.json
+        fields:
+          - { label: Heading, name: title, widget: string }
+          - { label: Search description, name: description, widget: text }
+          - { label: SEO title, name: seoTitle, widget: string }
+          - { label: SEO description, name: seoDescription, widget: text }
+          - { label: Empty state message, name: empty_message, widget: string }
+
   - name: blog
     label: Blog posts
     label_singular: Blog post
@@ -24,6 +114,9 @@ collections:
       - { label: Slug, name: slug, widget: string, hint: Lowercase words separated by hyphens; used in the post URL. }
       - { label: Publish date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: Description, name: description, widget: text, hint: Short summary shown on the blog page and in search results. }
+      - { label: SEO title, name: seoTitle, widget: string, required: false }
+      - { label: SEO description, name: seoDescription, widget: text, required: false }
       - { label: Published, name: published, widget: boolean, default: false }
       - { label: Cover image, name: image, widget: image, required: false }
+      - { label: Image alt text, name: image_alt, widget: string, required: false, hint: Describe the cover image for screen readers and search engines. }
       - { label: Body, name: body, widget: markdown }

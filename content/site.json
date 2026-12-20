@@ -1,0 +1,24 @@
+{
+  "name": "Saaiil Basnet",
+  "title": "Backend Engineer",
+  "description": "Saaiil Basnet is a backend engineer in Nepal working with Node.js, NestJS, PostgreSQL, REST APIs, and full-stack projects.",
+  "seoTitle": "Saaiil Basnet | Backend Engineer",
+  "seoDescription": "Saaiil Basnet is a backend engineer in Nepal working with Node.js, NestJS, PostgreSQL, REST APIs, and full-stack projects.",
+  "navigation": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "About",
+      "url": "/about-me/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blog/"
+    }
+  ],
+  "github": "https://github.com/saaiilbasnet",
+  "linkedin": "https://www.linkedin.com/in/saaiilbasnet/",
+  "email": "basnetssahil@gmail.com"
+}

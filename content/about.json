@@ -1,0 +1,64 @@
+{
+  "title": "About Me",
+  "description": "Backend engineer and BCSIT student at Medhavi College, focused on Node.js, NestJS, PostgreSQL, APIs, and AI/ML.",
+  "seoTitle": "About Saaiil Basnet | Backend Engineer",
+  "seoDescription": "Learn about Saaiil Basnet’s backend engineering experience, BCSIT studies, and technical skills.",
+  "intro": "I’m Saaiil Basnet, a backend engineer and BCSIT student interested in backend technology and AI/ML. I build REST APIs and database-driven applications with Node.js, NestJS, Express.js, TypeScript, and PostgreSQL. I’m currently investing time in learning AI/ML.",
+  "experience_heading": "Experience",
+  "experience": [
+    {
+      "role": "Junior Backend Developer",
+      "organization": "Online Notes Nepal",
+      "dates": "May 2026 - December 2026 · New Baneshwor, Kathmandu",
+      "description": "Working on backend and full-stack web development with Node.js, NestJS, Express.js, Sequelize, MySQL, and the MERN stack."
+    },
+    {
+      "role": "Backend Intern",
+      "organization": "Online Notes Nepal",
+      "dates": "December 2025 – May 2026",
+      "description": ""
+    }
+  ],
+  "education_heading": "Education",
+  "education": [
+    {
+      "qualification": "Bachelor of Computer Systems and Information Technology (BCSIT)",
+      "institution": "Medhavi College · Pokhara University · 2024 – 2028",
+      "details": "Currently in the fifth semester, third year."
+    },
+    {
+      "qualification": "NEB +2, Computer Science",
+      "institution": "Goldengate International College · 2022 – 2024",
+      "details": "Passed my +2 science with computer instead of biology with a GPA of 3.81 out of 4."
+    }
+  ],
+  "skills_heading": "Technical Skills",
+  "skills": [
+    {
+      "category": "Backend",
+      "items": "Node.js, NestJS, Express.js, TypeScript, REST APIs"
+    },
+    {
+      "category": "Databases",
+      "items": "PostgreSQL, MySQL, Supabase, Sequelize, TypeORM, SQL, database design"
+    },
+    {
+      "category": "API capabilities & Techniques",
+      "items": "JWT authentication, role-based access control (RBAC), file uploads, pagination, database migrations, Swagger/OpenAPI documentation, rate limiting, health checks, and structured logging"
+    },
+    {
+      "category": "Frontend",
+      "items": "React, JavaScript, HTML, CSS"
+    },
+    {
+      "category": "Languages",
+      "items": "Java, PHP, C, Python"
+    },
+    {
+      "category": "Tools",
+      "items": "Git, GitHub, Docker, Postman"
+    }
+  ],
+  "coursework_heading": "Coursework",
+  "coursework": "Programming coursework includes PHP form handling, validation, sessions, file operations, and authentication; Java object-oriented programming, generics, exceptions, file I/O, and Swing; C programming; and PostgreSQL."
+}
