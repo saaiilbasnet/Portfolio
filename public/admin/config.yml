@@ -1,0 +1,29 @@
+backend:
+  name: github
+  repo: saaiilbasnet/saaiilbasnet-portfolio
+  branch: main
+
+media_folder: public/images/blog
+public_folder: /images/blog
+publish_mode: editorial_workflow
+show_preview_links: false
+
+collections:
+  - name: blog
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/blog
+    create: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} · {{date}}"
+    sortable_fields: [date, title]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Slug, name: slug, widget: string, hint: Lowercase words separated by hyphens; used in the post URL. }
+      - { label: Publish date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Description, name: description, widget: text, hint: Short summary shown on the blog page and in search results. }
+      - { label: Published, name: published, widget: boolean, default: false }
+      - { label: Cover image, name: image, widget: image, required: false }
+      - { label: Body, name: body, widget: markdown }
