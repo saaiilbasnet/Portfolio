@@ -5,7 +5,7 @@ date: 2026-12-20
 description: A place for notes on backend development, software engineering, and AI/ML.
 seoTitle: Welcome to my blog | Saaiil Basnet
 seoDescription: Notes and articles by Saaiil Basnet on backend development, software engineering, and AI/ML.
-published: false
+published: true
 image: /images/blog/Yami _3.jpeg
 image_alt: image-of-yami-sukehiro
 ---
