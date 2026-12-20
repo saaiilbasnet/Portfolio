@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: saaiilbasnet/saaiilbasnet-portfolio
+  repo: saaiilbasnet/Portfolio
   branch: main
 
 media_folder: public/images/blog
