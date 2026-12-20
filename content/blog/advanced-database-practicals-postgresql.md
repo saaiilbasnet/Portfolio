@@ -1,12 +1,13 @@
 ---
-title: "What I Practiced in Advanced Database: PostgreSQL"
+title: 'What I Practiced in Advanced Database: PostgreSQL'
+slug: advance-database-dsc-482
 date: 2026-12-20
-description: "Notes from my Advanced Database practicals, covering SQL queries, PostgreSQL features, and PL/pgSQL routines."
+description: Notes from my Advanced Database practicals, covering SQL queries, PostgreSQL features, and PL/pgSQL routines.
 seoTitle: Advanced Database Practicals with PostgreSQL | Saaiil Basnet
-seoDescription: "A look at my PostgreSQL practicals: joins, CTEs, indexes, views, window functions, upserts, PL/pgSQL, and an inventory management assignment."
-published: false
-image: ''
-image_alt: ''
+seoDescription: 'A look at my PostgreSQL practicals: joins, CTEs, indexes, views, window functions, upserts, PL/pgSQL, and an inventory management assignment.'
+published: true
+image: /images/blog/quincecreative-server-2891812.jpg
+image_alt: image-for-advance-database
 ---
 
 My Advanced Database practical repository is a collection of SQL exercises from two parts of the course: SQL features and PostgreSQL’s procedural language. Working through these examples has helped me connect query writing with the routines and rules that a database can enforce.
