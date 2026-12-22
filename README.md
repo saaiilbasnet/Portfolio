@@ -27,6 +27,12 @@ The exported site is written to the `out/` directory.
 
 The site is hosted on Vercel. Push changes to the connected repository to start a deployment.
 
-## SEO settings
+## SEO and analytics settings
 
-Set `NEXT_PUBLIC_SITE_URL` to the live website URL so the sitemap and `robots.txt` use the correct address. Add `GOOGLE_SITE_VERIFICATION` to enable Google Search Console verification. These values can be configured as environment variables in Vercel.
+Set these environment variables in Vercel before deploying:
+
+- `NEXT_PUBLIC_SITE_URL`: the canonical production URL, used by metadata, `sitemap.xml`, and `robots.txt`.
+- `GOOGLE_SITE_VERIFICATION`: the content value from Google Search Console’s HTML tag verification method.
+- `NEXT_PUBLIC_GTM_ID`: the Google Tag Manager container ID, starting with `GTM-`.
+
+The GTM container can send Analytics data after a GA4 tag is configured and published in Google Tag Manager. The sitemap includes the home, About, and Blog pages plus published blog posts. `robots.txt` allows search crawlers and points to the sitemap.
