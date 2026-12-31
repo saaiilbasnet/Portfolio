@@ -15,7 +15,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return post ? {
     title: post.seoTitle ? { absolute: post.seoTitle } : post.title,
     description: post.seoDescription || post.description,
-    alternates: { canonical: `/blog/${post.slug}/` }
+    alternates: { canonical: `/blog/${post.slug}/` },
+    openGraph: {
+      type: 'article',
+      title: post.seoTitle || post.title,
+      description: post.seoDescription || post.description,
+      publishedTime: post.date,
+      url: `/blog/${post.slug}/`
+    }
   } : {}
 }
 

@@ -10,6 +10,12 @@
   "projects_heading": "Selected Projects",
   "projects": [
     {
+      "name": "Bloom Island for Ubuntu GNOME",
+      "description": "An experimental dynamic island for Ubuntu 26.04, built with a GNOME Shell bridge and a Quickshell interface. It brings compact controls and expandable panels to the top of the screen while restoring GNOME's panel when disabled.",
+      "stack": "GNOME Shell 50 · Quickshell · QML · JavaScript · Wayland · Debian packaging",
+      "url": "https://github.com/saaiilbasnet/bloom/tree/feat/ubuntu-island"
+    },
+    {
       "name": "NestJS Enterprise Starter",
       "description": "A reusable API foundation with JWT authentication, role-based access, PostgreSQL, file uploads, pagination, migrations, and Swagger documentation.",
       "stack": "NestJS · TypeScript · PostgreSQL · TypeORM",
