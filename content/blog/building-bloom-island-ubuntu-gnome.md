@@ -3,9 +3,11 @@ title: Building Bloom Island for Ubuntu GNOME
 slug: building-bloom-island-ubuntu-gnome
 date: 2026-12-31
 description: How I adapted Bloom's dynamic island for Ubuntu 26.04, GNOME Shell 50, and Wayland using a GNOME extension and Quickshell.
-seoTitle: Building Bloom Island for Ubuntu GNOME | Saaiil Basnet
-seoDescription: 'A look at the GNOME Shell bridge, Quickshell interface, desktop controls, panel restoration, and Debian packaging behind Bloom Island for Ubuntu.'
+seoTitle: Dynamic Island for Ubuntu GNOME | Saaiil Basnet
+seoDescription: A look at the GNOME Shell bridge, Quickshell interface, desktop controls, panel restoration, and Debian packaging behind Dynamic Island for Ubuntu.
 published: true
+image: ''
+image_alt: ''
 ---
 
 I wanted a compact control at the top of my Ubuntu desktop that could expand into useful panels without keeping the full-width GNOME bar in view. Bloom for Linux already had an island design with animations and panels, so I adapted its Quickshell interface for Ubuntu 26.04, GNOME Shell 50, and Wayland.
